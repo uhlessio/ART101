@@ -71,6 +71,9 @@ body {
 #zev:hover {
     border-color: red;
     transition: linear 500ms;
+     transform: scale(1.5);
+    position: relative;
+    z-index: 10;
 }
 
 #aiden {
@@ -98,11 +101,17 @@ a:hover {
 #snap:hover {
     border-color: red;
     transition: linear 500ms;
+     transform: scale(1.5);
+    position: relative;
+    z-index: 10;
 }
 
 #aiden:hover {
     transition: linear 500ms;
-    border-color: red;
+    border-color: red; 
+    transform: scale(1.5);
+    position: relative;
+    z-index: 10;
 }
 
 #gallery {
@@ -113,7 +122,6 @@ a:hover {
 #brinstartitle {
     font-family: "opticolumna-solid";
 }
-
 #brinstarlink {
     font-family: "opticolumna-solid";
 }
@@ -150,11 +158,7 @@ a:hover {
     background-color: #E1EEFF;
     padding: 10px;
 }
-img:hover {
-    transform: scale(1.5);
-    position: relative;
-    z-index: 10;
-}
+
 img.red {
     filter: sepia(1) hue-rotate(-50deg) saturate(6);
 }
